@@ -1,92 +1,92 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 12.5,
+    "name": "Playstation 5",
+    "category": "Consoles",
+    "description": "Flagship console from Japanese tech giant Sony.",
+    "price": 649.99,
     "image": "/images/products/product-1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "alt": "Placeholder image for Playstation 5"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 67.67,
+    "name": "Xbox Series X",
+    "category": "Consoles",
+    "description": "Flagship console from American powerhouse Microsoft.",
+    "price": 599.99,
     "image": "/images/products/product-2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "alt": "Placeholder image for Xbox Series X"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
+    "name": "Steam Deck",
+    "category": "Handhelds",
+    "description": "The revolutionary handheld pc from valve that begun the brand new wave.",
+    "price": 749.99,
     "image": "/images/products/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "alt": "Placeholder image for Steam Deck"
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
+    "name": "Retroid Pocked Duo Lite",
+    "category": "Handhelds",
+    "description": "The all new dual screen handheld from AYN's partner company Retroid.",
+    "price": 149.99,
     "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "alt": "Placeholder image for Retroid Pocked Duo Lite"
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
-    "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
+    "name": "Playstation Dual Sense",
+    "category": "Accessories",
+    "description": "Recommended controller for Playstation 5.",
+    "price": 79.99,
     "image": "/images/products/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "alt": "Placeholder image for Playstation Dual Sense"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
+    "name": "Steam Controller",
+    "category": "Accessories",
+    "description": "Brand new steam controller to go with all your gaming devices.",
+    "price": 99.99,
     "image": "/images/products/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
+    "alt": "Placeholder image for Steam Controller"
   },
   {
     "id": "7",
-    "name": "Hand Coffee Grinder",
+    "name": "AOC 20' Monitor",
     "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
+    "description": "Budget friendly monitor for fast paced gaming.",
+    "price": 95.00,
     "image": "/images/products/product-7.svg",
     "alt": "Placeholder image for Hand Coffee Grinder"
   },
   {
     "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
+    "name": "Dark Souls 3",
+    "category": "Games",
+    "description": "The epic conclusion to the Dark Souls saga.",
+    "price": 54.99,
     "image": "/images/products/product-8.svg",
-    "alt": "Placeholder image for Gooseneck Kettle"
+    "alt": "Placeholder image for Dark Souls 3"
   },
   {
     "id": "9",
-    "name": "Travel Mug",
+    "name": "The Elder Scrolls IV: Oblivion Remastered",
     "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
+    "description": "Experience Cyrodiil in 1080p in the remaster to this epic game.",
+    "price": 49.99,
     "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
+    "alt": "Placeholder image for The Elder Scrolls IV: Oblivion Remastered"
   },
   {
     "id": "10",
-    "name": "Tintendon Switch 2",
-    "category": "Gaming",
-    "description": "Play The Myth of Elda: Feral Winds on the go with this portable gaming console.",
+    "name": "Nintendo Switch 2",
+    "category": "Consoles",
+    "description": "All new Nintendo Switch 2 with 60fps in handheld mode.",
     "price": 499.99,
     "image": "/images/Placeholder.svg",
-    "alt": "Placeholder image for Tintendon Switch 2"
+    "alt": "Placeholder image for Nintendo Switch 2"
   }
 ]
