@@ -1,7 +1,43 @@
 <main>
-    <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+    <h1>GET IN TOUCH</h1>
+    <p>Have any questions? Need help in general? Reach out to us. Please. We need it. Like really.</p>
+    <section>
+        <article id="contact-form-container">
+            <p><b>Send us a message</b></p>
+            <form id="contact-form" method="POST" action="/contact">
+                <label for="name">Your Name</label>
+                <input type="text" id="name"  placeholder="Enter your name..." name="name" required>
 
-        </p>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email..." name="email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What is your enquiry about?" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+
+                <button type="submit" method="POST" action="/contact">Submit</button>
+            </form>
+        </article>
+    </section>
+    <h2>OTHER WAYS TO CONTACT US</h2>
+    <section>
+        <article class="contact-info">
+            <h3>Email</h3>
+            <p>fake123email@gameWorld.com</p>
+        </article>
+        <article class="contact-info">
+            <h3>Phone</h3>
+            <p>+353 87 022 2333</p>
+        </article>
+        <article class="contact-info">
+            <h3>Our Location</h3>
+            <p>123 Cloud District, WhiteRun, Skyrim</p>
+        </article>
+        <article class="contact-info">
+            <h3>Social Media</h3>
+            <p>Follow us on Instagram and TikTok @game_world1!</p>
+        </article>
+    </section>
 </main>
