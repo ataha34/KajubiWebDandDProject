@@ -73,6 +73,22 @@ app.get('/contact', (req, res) => {
     console.log('contact')
   });
 
+//login route
+app.get('/login', (req, res) => {
+    state={login : true}
+    head={title:"Login"}
+    res.render('login', { state, head});
+    console.log('login')
+  });
+
+//Register route
+app.get('/register', (req, res) => {
+    state={register : true}
+    head={title:"Register"}
+    res.render('register', { state, head});
+    console.log('register')
+  });
+
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
