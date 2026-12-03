@@ -1,19 +1,19 @@
 <main>
   <h1>Checkout</h1>
   <div id="cart-items"></div>
-  
+
   <section>
     <article>
         <h2>Delivery Address</h2>
         <form id="contact-form" method="POST" action="/contact">
         <label for="address1">Address line 1</label>
-        <input type="text" id="address1" placeholder="Enter your address..." name="address1" required>
+        <input type="text" id="address1" placeholder="Enter your address..." name="address1" required><br><br>
 
         <label for="address2">Address line 2</label>
-        <input type="text" id="address2" placeholder="Enter your address..." name="address2">
+        <input type="text" id="address2" placeholder="Enter your address..." name="address2"><br><br>
 
         <label for="city">City</label>
-        <input type="text" id="city" name="city" required>
+        <input type="text" id="city" name="city" required><br><br>
 
         <label for="county">County</label>
         <select id="county" name="county" required>
@@ -22,10 +22,10 @@
             <option value="Cork">Cork</option>
             <option value="Galway">Galway</option>
             <option value="Limerick">Limerick</option>
-        </select>
+        </select><br><br>
 
         <label for="subject">Phone Number</label>
-        <input type="text" id="subject" name="subject" placeholder="Enter your phone number..." required>
+        <input type="text" id="subject" name="subject" placeholder="Enter your phone number..." required><br><br>
 
         <button type="submit" method="POST" action="/contact">Submit</button>
     </form>
