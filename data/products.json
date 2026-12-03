@@ -28,12 +28,12 @@
   },
   {
     "id": "4",
-    "name": "Retroid Pocked Duo Lite",
+    "name": "Retroid Pocket Duo Lite",
     "category": "Handhelds",
     "description": "The all new dual screen handheld from AYN's partner company Retroid.",
     "price": 149.99,
     "image": "/images/products/product-4.svg",
-    "alt": "Placeholder image for Retroid Pocked Duo Lite"
+    "alt": "Placeholder image for Retroid Pocket Duo Lite"
   },
   {
     "id": "5",
@@ -56,11 +56,11 @@
   {
     "id": "7",
     "name": "AOC 20' Monitor",
-    "category": "Brewing",
+    "category": "Monitors",
     "description": "Budget friendly monitor for fast paced gaming.",
     "price": 95.00,
     "image": "/images/products/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "alt": "Placeholder image for AOC 20' Monitor"
   },
   {
     "id": "8",
