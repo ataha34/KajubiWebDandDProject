@@ -56,7 +56,7 @@
   {
     "id": "7",
     "name": "AOC 20' Monitor",
-    "category": "Monitors",
+    "category": "Accessories",
     "description": "Budget friendly monitor for fast paced gaming.",
     "price": 95.00,
     "image": "/images/products/product-7.svg",
@@ -73,12 +73,12 @@
   },
   {
     "id": "9",
-    "name": "The Elder Scrolls IV: Oblivion Remastered",
-    "category": "Accessories",
-    "description": "Experience Cyrodiil in 1080p in the remaster to this epic game.",
+    "name": "The Elder Scrolls V: Skyrim",
+    "category": "Games",
+    "description": "Experience the frozen wasteland of Tamriel in this epic open-world RPG.",
     "price": 49.99,
     "image": "/images/products/product-9.svg",
-    "alt": "Placeholder image for The Elder Scrolls IV: Oblivion Remastered"
+    "alt": "Placeholder image for The Elder Scrolls V: Skyrim"
   },
   {
     "id": "10",
