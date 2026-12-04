@@ -100,6 +100,21 @@ img {
     height: auto;
 }
 
+/* tablet */
+@media (max-width: 900px) {
+    
+    main {
+        padding: 1.5rem 0.75rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .product-card img {
+        height: 220px;
+    }
+}
 
 /* Mobile */
 @media (max-width: 600px) {
@@ -117,19 +132,3 @@ img {
     }
 }
 
-
-/* tablet */
-@media (max-width: 900px) {
-    
-    main {
-        padding: 1.5rem 0.75rem;
-    }
-
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    .product-card img {
-        height: 220px;
-    }
-}
