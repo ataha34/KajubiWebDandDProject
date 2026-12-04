@@ -44,13 +44,34 @@ main {
     text-decoration: underline;
 }
 
+/* Shop */
+.shop-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    Margin-bottom: 0.75rem;
+}
+.page-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #555;
+}
+
 /* Products */
 .product-card {
     height: 100%;
+    display: flex;
+    flex-direction: column;
+
     border: 1px solid #6585a5;
     border-radius: 10px;
-    overflow: hidden;
     background-color: #fff;
+    
+    overflow: hidden;
+
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -61,21 +82,53 @@ main {
 .product-card img {
     width: 100%;
     height: 200px;
-    object-fit: cover;
+    object-fit: contain;
+    padding: 1rem;
+    background-color: #f8f9fa;
+}
+
+.product-card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+    padding: 1rem;
 }
 
 .product-name {
     font-size: 1.2rem;
     font-weight: 600;
+    margin-bottom: 0.5rem;
     color: #198787;
+}
+.product-name a {
+    text-decoration: underline;
+    text-decoration-color: none;
+}
+
+.product-name a:hover {
+    text-decoration: none;
+}
+.product-category { 
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+.product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: auto;
+    margin-bottom: 1rem;
 }
 
 /* Buttons */
 .add-to-cart {
     width: 100%;
     padding: 0.75rem;
+
     border: none;
     border-radius: 5px;
+
     background-color: #198787;
     color: white;
     font-weight: 600;
@@ -100,35 +153,37 @@ img {
     height: auto;
 }
 
-/* tablet */
-@media (max-width: 900px) {
-    
-    main {
-        padding: 1.5rem 0.75rem;
-    }
-
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    .product-card img {
-        height: 220px;
-    }
-}
 
 /* Mobile */
 @media (max-width: 600px) {
 
-    main {
-        padding: 1rem 0.5rem;
+    .page-title {
+        font-size: 1.7rem;
     }
-
-    h1 {
-        font-size: 1.5rem;
-    }
-
-    .product-card img {
+    .product-image {
         height: 180px;
     }
 }
 
+/* Tablet & Desktop */
+@media (min-width: 601px) {
+
+    .product_image {
+        height: 220px;
+    }
+}
+
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    .product-card, 
+    .add-to-cart {
+        transition: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
