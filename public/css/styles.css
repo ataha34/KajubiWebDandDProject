@@ -16,7 +16,7 @@ header {
 }
 
 nav {
-    display: none;
+    /*display: none;*/
 }
 
 
@@ -37,6 +37,15 @@ nav a {
 
 nav a:hover {
     background-color: #444;
+}
+
+.button {
+    border-radius: 3px;
+    background-color: black;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    text-decoration: solid;
+    color: white;
 }
 
 /* Mobile */
