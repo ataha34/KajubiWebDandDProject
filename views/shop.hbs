@@ -1,16 +1,29 @@
 
-<main>
-  <h1>Shop</h1>
+<main class="container py-4">
 
-  {{#each products}}
-    <article>
-      <img src="{{image}}" alt="{{alt}}" width="300">
-      <h2>{{name}}</h2>
-      <!-- <p>Product ID: {{id}}</p> -->
-      <h2>Category: {{category}}</h2>
-{{!-- note euro is a helper function that formats the price as a euro currency string --}}
-      <p>Price: {{euro price}}</p>
-      <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
-    </article>
-  {{/each}}
+  <section class="shop-header mb-4">
+    <h1 class="page-title">Games and Such</h1>
+    <p class="page-intro">
+      Explore out our game collection, consoles from 
+      all generations and gaming accessories.
+    </p>
+  </section>
+
+  <section aria-label="Product List">
+    <div class="product-list">
+      {{#each products}}
+      <div class="product-card">
+        <article class="product-content">
+          <img src="{{image}}" alt="{{alt}}" width="300">
+          <div>
+            <h2>{{name}}</h2>
+            <p>Category: {{category}}</p>
+            <p>Price: {{euro price}}</p>
+            <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+          </div>
+        </article>
+      </div>
+      {{/each}}
+    </div>
+  </section>
 </main>
