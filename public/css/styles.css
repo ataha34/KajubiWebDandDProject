@@ -31,17 +31,51 @@ main {
 
 /* Nav */
 .navbar {
-    padding: 1rem;
+    padding: 1rem 0;
 }
 
 .navbar-brand { 
     font-weight: 700;
     font-size: 1.5rem;
+    letter-spacing: 1px;
 }
 
-.nav-link:hover, 
-.nav-link:focus-visible {
-    text-decoration: underline;
+.navbar .nav-link {
+    color: #ffffff;
+    margin-left: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+ .navbar .nav-link:hover, 
+.navbar .nav-link:focus-visible {
+    color: #20b2aa;
+}
+
+.navbar .nav-link.active {
+    color: #20b2aa;
+    font-weight: 700;
+}
+/* Skip link accessibility */
+.skip-link {
+    position: asbsolute;
+    top: -50px;
+    left: 10px;
+    background: #ffffff;
+    color: #000000;
+    padding: 10px;
+    z-index: 2000;
+}
+
+.skip-link:focus {
+    top: 10x;
+}
+
+/* Footer */
+.site-footer {
+    background-color : #212529;
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
 }
 
 /* Shop */

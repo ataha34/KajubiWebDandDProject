@@ -55,11 +55,12 @@ app.get('/', (req, res) => {
 
 });
 
-// about route
+// aboutUs route
 app.get('/aboutUs', (req, res) => {
+  //make the variables local, will see if probable. delete or keep pending
+  const state = {aboutUs:true}
+  const head = {title: "About Us"}
 
-  state={aboutUs:true}
-  head={title: "About Us"}
   res.render('aboutUs', {state, head});
   console.log('aboutUs')
 
@@ -111,8 +112,8 @@ app.get('/product/:id', (req, res) => {
     return res.status(404).render('404', { head });
   }
 
- // const state = { shop: true };
- const state = {}
+  const state = { shop: true };
+  //const state = {}
   const head = { title: product.name };
   res.render('product', { state, head, product });
 });
