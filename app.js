@@ -45,9 +45,9 @@ app.use(express.static('public'));
 app.get('/', (req, res) => {
 
   // set active for navigation - Added const to state pending removal 
-  const state = { home: true }
+  const state = { home: true };
   // set specifics for <head> - Added const to head pending removal
-  const head = { title: "Home" } 
+  const head = { title: "Home" };
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
@@ -58,8 +58,8 @@ app.get('/', (req, res) => {
 // aboutUs route
 app.get('/aboutUs', (req, res) => {
   //make the variables local, will see if probable. delete or keep pending
-  const state = {aboutUs:true}
-  const head = {title: "About Us"}
+  const state = { aboutUs: true };
+  const head = { title: "About Us"};
 
   res.render('aboutUs', {state, head});
   console.log('aboutUs')
@@ -68,24 +68,27 @@ app.get('/aboutUs', (req, res) => {
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact"}
+    //added const to state and head pending removal
+    const state = { contact : true };
+    const head = { title: "Contact" };
     res.render('contact', { state, head});
     console.log('contact')
   });
 
 //login route
 app.get('/login', (req, res) => {
-    state={login : true}
-    head={title:"Login"}
+    //added const to state and head pending removal
+    const state = { login : true };
+    const head = { title: "Login" };
     res.render('login', { state, head});
     console.log('login')
   });
 
 //Register route
 app.get('/register', (req, res) => {
-    state={register : true}
-    head={title:"Register"}
+    //added const to state and head pending removal
+    const state ={register : true};
+    const head = {title:"Register"};
     res.render('register', { state, head});
     console.log('register')
   });
@@ -93,6 +96,7 @@ app.get('/register', (req, res) => {
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
+  //added const to state and head pending removal
   const state = { shop: true };
   const head = { title: 'Shop' };
   // pass the whole products array to the "shop" view
