@@ -44,10 +44,10 @@ app.use(express.static('public'));
 // home page or home route
 app.get('/', (req, res) => {
 
-  // set active for navigation
-  state={home:true}
-  // set specifics for <head>
-  head={title: "Home"}
+  // set active for navigation - Added const to state pending removal 
+  const state = { home: true }
+  // set specifics for <head> - Added const to head pending removal
+  const head = { title: "Home" } 
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
