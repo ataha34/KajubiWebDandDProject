@@ -291,6 +291,132 @@ img {
     color: #ffffff;
 }
 
+/* About us page */
+.about-hero {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    background : linear-gradient(135deg, #17212b, #263f50);
+    border-radius: 12px;
+    color: #ffffff;
+}
+
+.about-hero-content {
+    max-width: 750px;
+}
+
+.about-eyebrow {
+    color: #20b2aa;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-hero h1 {
+    color: #ffffff;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    margin-bottom: 1.25rem;
+}
+
+.about-hero p {
+    color: #e8e9eb;
+}
+
+.about-button {
+    margin-top: 1rem;
+    padding: 0.85rem 1.5rem;
+    background-color: #198787;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.about-button:hover {
+    background-color: #0f5252;
+    color: #ffffff;
+}
+
+/* who we are */
+.about-introduction {
+    max-width: 800px;
+    margin: 3rem auto;
+    text-align: center;
+}
+
+.about-introduction h2, .offers-section h2, .mission-section h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.about-introduction p {
+    color: #555555;
+    font-size: 1.05rem;
+}
+
+/* our offers */
+.offers-section {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.offers-section {
+    color: #555555;
+    margin-bottom: 2rem;
+}
+
+.category-card {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+    background-color: #ffffff;
+    border: 1px solid #d5dce3;
+    border-radius: 10px;
+    transition: transform 0.2 ease, box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.category-card h3 {
+    color: #198787;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.category-card p {
+    color: #555555;
+    margin-bottom: 0;
+}
+
+/* our mission */
+.mission-section {
+    margin-top: 3rem;
+    padding: 2.5rem 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #d5dce3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.mission-section p {
+    max-width: 650px;
+    margin: 0 auto 1rem;
+    color : #555555;
+}
+
+.mission-signature {
+    color: #198787 !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
 
 
 /* Mobile */
@@ -312,6 +438,16 @@ img {
     }
     .membership-section {
         padding: 2rem 1rem;
+    }
+    .about-hero {
+        min-height: 300px;
+        padding: 2.5rem 1rem;
+    }
+    .about-introduction {
+        margin: 2rem auto;
+    }
+    .offers-section, .mission-section {
+        margin-top: 2rem;
     }
 }
 
