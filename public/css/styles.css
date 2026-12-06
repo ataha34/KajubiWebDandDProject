@@ -195,15 +195,123 @@ img {
     height: auto;
 }
 
+/* Home Page */
+.home-hero {
+    min-height: 420px;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #17212b, #263f50);
+    border-radius: 12x;
+}
+
+.home-hero-content {
+    max-width: 700px;
+}
+
+.home-eyebrow {
+    color: #20b2aa;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.home-hero h1 {
+    color: #ffffff;
+    font-weight: 800;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    margin-bottom: 1.25rem;
+}
+
+.home-intro {
+    color: #e8e9eb;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.home-button {
+    background-color: #198787;
+    color: #ffffff;
+}
+
+/* Membership */
+.membership-section {
+    margin-top: 2.5rem;
+    padding: 2.5rem 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #d5dce3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.membership-content {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.membership-section h2 {
+    font-size: 1.8rem;
+    font-weight: 7000;
+    margin-bottom: 1rem;
+}
+
+.membership-section p {
+    color: #555555;
+    margin-bottom: 1.5rem;
+}
+
+.membership-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.login-button, .register-button {
+    min-width: 120px;
+    padding: 0.75rem 1.25rem;
+    font-weight: 700;
+}
+
+.login-button {
+    background-color: #198787;
+    color: #ffffff;
+}
+
+.login-button:hover {
+    background-color: #0f5252;
+    color: #ffffff;
+}
+
+.register-button {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+
 
 /* Mobile */
 @media (max-width: 600px) {
+
 
     .page-title {
         font-size: 1.7rem;
     }
     .product-image {
         height: 180px;
+    }
+    .home-hero {
+        min-height: 350px;
+        padding: 3rem 1rem;
+    }
+    .home-intro {
+        font-size: 1rem;
+    }
+    .membership-section {
+        padding: 2rem 1rem;
     }
 }
 
