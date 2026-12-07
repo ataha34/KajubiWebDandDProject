@@ -40,6 +40,8 @@ app.set('views',  'views');
 // where to find static files - css, images, js
 
 app.use(express.static('public'));
+//new line to make form functional - may or may not remove
+app.use(express.urlencoded({extended: true}));
 
 // home page or home route
 app.get('/', (req, res) => {
@@ -71,6 +73,10 @@ app.get('/contact', (req, res) => {
     //added const to state and head pending removal
     const state = { contact : true };
     const head = { title: "Contact" };
+
+    console.log("Contact form submitted");
+    console.log(req.body);
+
     res.render('contact', { state, head});
     console.log('contact')
   });
