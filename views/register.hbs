@@ -6,6 +6,10 @@
             <p>Register today and become part of our Skyrim cult</p>
         </div>
 
+        {{#if error}}
+        <p class="account-error" role="alert">{{error}}</p>
+        {{/if}}
+
         {{#if message}}
         <p class="account-message" role="status">{{message}}</p>
         {{/if}}
