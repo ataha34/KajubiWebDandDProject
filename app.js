@@ -113,7 +113,7 @@ app.get('/register', (req, res) => {
     //added const to state and head pending removal
     const state ={register : true};
     const head = {title:"Register"};
-    
+
     res.render('register', { state, head});
     console.log('register')
   });
@@ -121,6 +121,10 @@ app.get('/register', (req, res) => {
 app.post('/register', (req, res) => {
   const state = { register: true };
   const head = { title: "register "};
+
+  if (req.body.password !== req.body.confrimPassword) {
+    return res.status(400).render('register', { state, head, error: "Passwords do not match. Please enter matching passwords."});
+  }
 
   console.log("Contact form submitted:");
   console.log(req.body);

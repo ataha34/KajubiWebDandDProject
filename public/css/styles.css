@@ -623,6 +623,14 @@ img {
     border-radius: 6px;
 }
 
+.account-error {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    background-color: #f8d7da;
+    color: #8c1111;
+    border-radius: 6px;
+}
+
 /* Mobile */
 @media (max-width: 600px) {
 
