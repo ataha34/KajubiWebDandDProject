@@ -6,6 +6,10 @@
             <p>Register today and become part of our Skyrim cult</p>
         </div>
 
+        {{#if message}}
+        <p class="account-message" role="status">{{message}}</p>
+        {{/if}}
+
         <form id="register-form" method="POST" action="/register">
 
         <div class="form-group">
@@ -38,7 +42,7 @@
     </form>
 
     <p class="account-switch">Already have an account?<a href="/login">Login here</a></p>
-    
+
     </section>
     
 </main>

@@ -6,6 +6,10 @@
             <P>Sign back into your account.</P>
         </div>
 
+        {{#if message}}
+        <p class="account-message" role="status">{{message}}</p>
+        {{/if}}
+
         <form id="login-form" method="POST" action="/login">
         <div class="form-group">
             <label for="login-email">Email Address</label>

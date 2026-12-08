@@ -550,6 +550,79 @@ img {
     border-radius: 6px;
 }
 
+/* login and register pages */
+.account-page {
+    max-width:650px;
+    margin: 0 auto;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.account-card {
+    background-color: #ffffff;
+    border: 1px solid #d5dce3;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.account-eyebrow {
+    color: #198787;
+    font-weight: 700;
+    letter-spacing : 2px;
+    margin-bottom: 0.5rem;
+}
+
+.account-heaading h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+}
+
+.account-heading p:last-child {
+    color: #555555;
+}
+
+.account-submit {
+    width: 100%;
+    padding: 0.85rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #198787;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+    tansition: background-color 0.2s ease;
+}
+
+.account-submit:hover {
+    background-color: #0f5252;
+}
+
+.account-switch {
+    margin: 1.5rem 0 0;
+    text-align: center;
+    color: #555555;
+}
+
+.account-switch a {
+    color: #198787;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.account-switch a:hover {
+    text-decoration: underline;
+}
+
+.account-message {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-radius: 6px;
+}
+
 /* Mobile */
 @media (max-width: 600px) {
 
@@ -588,6 +661,16 @@ img {
     }
     .contact-form-container {
         padding: 1.5rem;
+    }
+    /* login and register */
+    .account-page {
+        padding: 1.5rem 0.5rem;
+    }
+    .account-card {
+        padding: 1.5rem;
+    }
+    .ccount-heading h1 {
+        font-size: 1.7rem;
     }
 }
 

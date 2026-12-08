@@ -97,6 +97,13 @@ app.get('/login', (req, res) => {
     res.render('login', { state, head});
     console.log('login')
   });
+//login form
+app.post('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: "login "};
+
+  res.render('login', { state, head, message: "Login details submitted successfully."});
+});
 
 //Register route
 app.get('/register', (req, res) => {
@@ -106,7 +113,13 @@ app.get('/register', (req, res) => {
     res.render('register', { state, head});
     console.log('register')
   });
+//register form
+app.post('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: "register "};
 
+  res.render('register', { state, head, message: "Registration details submitted successfully."});
+});
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
