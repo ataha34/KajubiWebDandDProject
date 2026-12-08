@@ -74,12 +74,20 @@ app.get('/contact', (req, res) => {
     const state = { contact : true };
     const head = { title: "Contact" };
 
-    console.log("Contact form submitted");
-    console.log(req.body);
-
-    res.render('contact', { state, head, success: true});
-    //console.log('contact')
+    res.render('contact', { state, head});
+    console.log('contact')
   });
+
+//contact form submission
+app.post('/contact', (req, res) => {
+  const state = { contact: true };
+  const head = { title: "contact" };
+
+  console.log("Contact form submitted:");
+  console.log(req.body);
+
+  res.render('contact', { state, head, success: true });
+});
 
 //login route
 app.get('/login', (req, res) => {
