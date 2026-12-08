@@ -122,14 +122,14 @@ app.post('/register', (req, res) => {
   const state = { register: true };
   const head = { title: "register "};
 
-  if (req.body.password !== req.body.confrimPassword) {
+  if (req.body.password !== req.body.confirmPassword) {
     return res.status(400).render('register', { state, head, error: "Passwords do not match. Please enter matching passwords."});
   }
 
+  res.render('register', { state, head, message: "Registration details submitted successfully."});
+
   console.log("Contact form submitted:");
   console.log(req.body);
-
-  res.render('register', { state, head, message: "Registration details submitted successfully."});
 });
 
 // shop route - lists every product
