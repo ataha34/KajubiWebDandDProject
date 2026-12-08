@@ -102,6 +102,9 @@ app.post('/login', (req, res) => {
   const state = { login: true };
   const head = { title: "login "};
 
+  console.log("Contact form submitted:");
+  console.log(req.body);
+
   res.render('login', { state, head, message: "Login details submitted successfully."});
 });
 
@@ -110,6 +113,7 @@ app.get('/register', (req, res) => {
     //added const to state and head pending removal
     const state ={register : true};
     const head = {title:"Register"};
+    
     res.render('register', { state, head});
     console.log('register')
   });
@@ -117,6 +121,9 @@ app.get('/register', (req, res) => {
 app.post('/register', (req, res) => {
   const state = { register: true };
   const head = { title: "register "};
+
+  console.log("Contact form submitted:");
+  console.log(req.body);
 
   res.render('register', { state, head, message: "Registration details submitted successfully."});
 });
