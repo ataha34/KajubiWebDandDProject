@@ -77,8 +77,8 @@ app.get('/contact', (req, res) => {
     console.log("Contact form submitted");
     console.log(req.body);
 
-    res.render('contact', { state, head});
-    console.log('contact')
+    res.render('contact', { state, head, success: true});
+    //console.log('contact')
   });
 
 //login route
