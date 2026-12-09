@@ -1,15 +1,22 @@
-<main>
-  <article id="product">
-    <img class="product-image" src="{{product.image}}" alt="{{product.alt}}" width="400">
+<main class="product-page">
+  <a href="/shop" class="back-to-shop">&larr; Back to Shop</a>
+
+  <article id="product" class="product-detail-card">
+
+    <div class="product-detail-image">
+      <img class="product-image" src="{{product.image}}" alt="{{product.alt}}" width="400">
+    </div>
     
-    <div class="product-details">
-      <h1 class="product-name">{{product.name}}</h1>
-      <p class="product-category">Category: {{product.category}}</p>
-      <p class="product-description">{{product.description}}</p>
-      <p class="product-price">Price: {{euro product.price}}</p>
+    <div class="product-detail-content">
+      <h1 class="product-detail-name">{{product.name}}</h1>
+      <p class="product-detail-category">{{product.category}}</p>
+      <p class="product-detail-description">{{product.description}}</p>
+      <p class="product-detail-price">{{euro product.price}}</p>
+    
+      <button class="add-to-cart" id="add-to-cart" type="button" data-add-to-cart="{{product.id}}">ADD TO CART</button>
+      <p data-cart-message aria-live="polite"></p>
     </div>
 
-    <button class="add-to-cart" id="add-to-cart" type="button" data-add-to-cart="{{product.id}}">Add to cart</button>
-    <p data-cart-message aria-live="polite"></p>
   </article>
+
 </main>
