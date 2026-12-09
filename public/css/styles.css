@@ -724,6 +724,7 @@ img {
 .add-to-cart:hover {
     background-color: #0f5252;
 }
+/* cart page */
 .cart-hero {
     text-align: center;
     max-width: 750px;
@@ -754,7 +755,7 @@ img {
 }
 .cart-item {
     display: grid;
-    grid-template-columns: 100px 1fr auto auto auto;
+    grid-template-columns: 100px minmax(0, 1fr) auto auto auto auto;
     align-items: center;
     gap: 1.5rem;
     padding: 1.5rem;
@@ -791,8 +792,16 @@ img {
 .line-total {
     font-weight: 700;
 }
+.cart-item button {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0394b;
+    color: #ffffff;
+    cursor: pointer;
+}
 .cart-item button:hover {
-    background-color: #bd2d3b;
+    background-color: #dd1328;
 }
 /* cart summary */
 .cart-summary {
