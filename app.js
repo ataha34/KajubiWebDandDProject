@@ -177,9 +177,9 @@ app.get('/checkout', (req, res) => {
 });
 //checkout form submission
 app.post('/checkout', (req, res) => {
-  console.log("Checkout details submitted:");
-  console.log(req.body);
-
+  const state = { cart: true };
+  const head = { title: 'Checkout' };
+  
   console.log("Checkout details submitted:");
   console.log(req.body);
 
