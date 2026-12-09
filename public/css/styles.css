@@ -876,7 +876,7 @@ img {
 /* form fields */
 #checkout-form select {
     width: 100%;
-    paddding: 0.75rem;
+    padding: 0.75rem;
     border: 1px solid #ced4da;
     border-radius: 6px;
     font-family: inherit;
