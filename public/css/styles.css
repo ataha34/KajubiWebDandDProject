@@ -632,9 +632,26 @@ img {
     max-width: 1200px;
     margin: 0 auto;
 }
-.shop-header {
+.shop-hero {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 3rem;
+}
+.shop-hero .page-title {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+/*.page-title {
+    
+    Margin-bottom: 0.75rem;
+}*/
+.shop-hero .page-intro {
+    max-width: 700px;
+    margin: 0 auto;
+}
+.page-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #555;
 }
 .Product-card {
     height: 100%;
