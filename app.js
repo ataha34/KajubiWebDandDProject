@@ -172,7 +172,18 @@ app.get('/cart', (req, res) => {
 app.get('/checkout', (req, res) => {
   const state = { cart: true };
   const head = { title: 'Checkout' };
-  res.render('checkout', { state, head });
+
+  res.render('checkout', { state, head, success: true });
+});
+//checkout form submission
+app.post('/checkout', (req, res) => {
+  const state = { cart: true };
+  const head = { title: 'Checkout' };
+
+  console.log("Checkout details submitted:");
+  console.log(req.body);
+
+  res.render('checkout', { state, head, success: true });
 });
 
 
