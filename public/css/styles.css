@@ -384,7 +384,7 @@ img {
 }
 
 /* submission confirmation */
-.contact-success {
+.contact-success, .account-message, .checkout-success {
     padding: 1rem;
     margin-bottom: 1.5rem;
     background-color: #d1e7dd;
@@ -441,14 +441,6 @@ img {
 
 .account-switch a:hover {
     text-decoration: underline;
-}
-
-.account-message {
-    padding: 1rem;
-    margin-bottom: 1.5rem;
-    background-color: #d1e7dd;
-    color: #0f5132;
-    border-radius: 6px;
 }
 
 .account-error {
@@ -745,13 +737,6 @@ img {
 }
 .back-to-cart:hover {
     text-decoration: underline;
-}
-.checkout-success {
-    padding: 1rem;
-    margin-bottom: 1.5rem;
-    background-color: #d1e7dd;
-    color: #0f5132;
-    border-radius: 6px;
 }
 
 /* Mobile */
