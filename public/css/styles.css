@@ -338,7 +338,7 @@ img {
     border-color: #198787
 }
 
-.contact-submit {
+.contact-submit, .account-submit, .checkout-submit {
     width: 100%;
     padding: 0.85rem;
     border:none;
@@ -349,7 +349,7 @@ img {
     cursor: pointer;
 }
 
-.contact-submit:hover {
+.contact-submit:hover,  .account-submit:hover, .checkout-submit:hover {
     background-color: #0f5252;
 }
 
@@ -425,21 +425,7 @@ img {
     color: #555555;
 }
 
-.account-submit {
-    width: 100%;
-    padding: 0.85rem;
-    border: none;
-    border-radius: 6px;
-    background-color: #198787;
-    color: #ffffff;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
 
-.account-submit:hover {
-    background-color: #0f5252;
-}
 
 .account-switch {
     margin: 1.5rem 0 0;
@@ -745,19 +731,7 @@ img {
     border-color: #198787;
     outline: 3px solid rgba(25, 135, 135, 0.15);
 }
-.checkout-submit {
-    width: 100%;
-    padding: 0.85rem;
-    border: none;
-    border-radius: 6px;
-    background-color: #198787;
-    color: #ffffff;
-    font-weight: 700;
-    cursor: pointer;
-}
-.checkout-submit:hover {
-    background-color: #0f5252;
-}
+
 /* order summary*/
 .checkout-order0summary .cart-item {
     grid-template-columns: 70px minmax(0, 1fr);
