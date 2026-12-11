@@ -195,9 +195,7 @@ img {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
 .category-card h3 {
-    color: #198787;
     font-size: 1.2rem;
-    font-weight: 700;
     margin-bottom: 1rem;
 }
 .category-card p {
@@ -219,7 +217,7 @@ img {
     letter-spacing: 1px;
 }
 /* contact form */
-.contact-form-container {
+.contact-form-container, .checkout-form-container, .checkout-order-summary {
     padding: 2rem;
 }
 .contact-form-container h2, .contact-details h2, .checkout-form-container h2, .checkout-order-summary h2 {
@@ -279,9 +277,11 @@ img {
     padding: 2.5rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
-.account-eyebrow {
+.account-eyebrow, .category-card h3, .product-detail-category {
     color: #198787;
     font-weight: 700;
+}
+.account-eyebrow {
     letter-spacing : 2px;
     margin-bottom: 0.5rem;
 }
@@ -334,8 +334,6 @@ img {
 }
 /* product info */
 .product-detail-category {
-    color: #198787;
-    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 0.75rem;
@@ -466,9 +464,6 @@ img {
     font-weight: 700;
     text-decoration: none;
 }
-.checkout-form-container, .checkout-order-summary {
-    padding: 2rem;
-}
 /* order summary*/
 .checkout-order-summary .cart-item {
     grid-template-columns: 70px minmax(0, 1fr);
@@ -516,15 +511,12 @@ img {
         margin-top: 2rem;
     }
     /* contact page */
-    .contact-form-container {
-        padding: 1.5rem;
+    .contact-form-container, .checkout-form-container, .checkout-order-summary, .account-card {
+    padding: 1.5rem;
     }
     /* login and register */
     .account-page {
         padding: 1.5rem 0.5rem;
-    }
-    .account-card {
-        padding: 1.5rem;
     }
     .account-heading h1 {
         font-size: 1.7rem;
@@ -553,10 +545,6 @@ img {
     }
     .cart-item label, .cart-item button, .cart-item input, .cart-item .line-total {
         grid-column: 2;
-    }
-    /* Checkout pae */
-    .checkout-form-container, .checkout-order-summary {
-        padding: 1.5rem;
     }
 }
 /* Tablet & Desktop */
