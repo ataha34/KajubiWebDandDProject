@@ -331,9 +331,10 @@ img {
 .form-group textarea {
     resize: vertical;
 }
-
-.form-group input:focus, .form-group textarea:focus {
-    border-color: #198787
+.form-group input:focus, .form-group textarea:focus,
+ #checkout-form input:focus, #checkout-form select:focus {
+    border-color: #198787;
+    outline: 3px solid rgba(25, 135, 135, 0.15);
 }
 
 .contact-submit, .account-submit, .checkout-submit {
@@ -685,11 +686,6 @@ img {
     color: #555555;
     margin-bottom: 1.5rem;
 }
-#checkout-form input:focus, #checkout-form select:focus {
-    border-color: #198787;
-    outline: 3px solid rgba(25, 135, 135, 0.15);
-}
-
 /* order summary*/
 .checkout-order0summary .cart-item {
     grid-template-columns: 70px minmax(0, 1fr);
