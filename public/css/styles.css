@@ -159,6 +159,11 @@ img {
 .membership-section p {
     margin-bottom: 1.5rem;
 }
+.login-button:hover, .about-button:hover, .contact-submit:hover, .account-submit:hover,
+.checkout-submit:hover, .checkout-link:hover {
+    background-color: #0f5252;
+    color: #ffffff;
+}
 .login-button, .register-button {
     min-width: 120px;
     padding: 0.75rem 1.25rem;
@@ -168,19 +173,10 @@ img {
     background-color: #198787;
     color: #ffffff;
 }
-
-.login-button:hover {
-    background-color: #0f5252;
-    color: #ffffff;
-}
-
 .register-button {
     background-color: #212529;
     color: #ffffff;
 }
-
-
-
 .about-button {
     margin-top: 1rem;
     padding: 0.85rem 1.5rem;
@@ -188,66 +184,50 @@ img {
     color: #ffffff;
     font-weight: 700;
 }
-
-.about-button:hover {
-    background-color: #0f5252;
-    color: #ffffff;
-}
-
 /* who we are */
 .about-introduction {
     max-width: 800px;
     margin: 3rem auto;
     text-align: center;
 }
-
 .about-introduction h2, .offers-section h2, .mission-section h2 {
     font-size: 1.8rem;
     font-weight: 700;
     margin-bottom: 1rem;
 }
-
 .about-introduction p {
     font-size: 1.05rem;
 }
-
 /* our offers */
 .offers-section {
     margin-top: 3rem;
     text-align: center;
-    color: #555555;
     margin-bottom: 2rem;
 }
-
 .category-card {
     height: 100%;
     padding: 2rem 1.25rem;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
 .category-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
-
 .category-card h3 {
     color: #198787;
     font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 1rem;
 }
-
 .category-card p {
     margin-bottom: 0;
 }
-
 /* our mission */
 .mission-section {
     margin-top: 3rem;
     padding: 2.5rem 1.5rem;
     text-align: center;
 }
-
 .mission-section p {
     max-width: 650px;
     margin: 0 auto 1rem;
@@ -283,9 +263,6 @@ img {
     color: #ffffff;
     font-weight: 700;
     cursor: pointer;
-}
-.contact-submit:hover,  .account-submit:hover, .checkout-submit:hover {
-    background-color: #0f5252;
 }
 /* contact cards */
 .contact-details h2 {
@@ -375,7 +352,6 @@ img {
     max-height: 400px;
     object-fit: contain;
 }
-
 /* product info */
 .product-detail-category {
     color: #198787;
@@ -439,7 +415,6 @@ img {
     text-decoration: none;
 }
 .product-category {
-    color: #555555;
     font-size: 0.9rem;
     margin-bottom: 0.75rem;
 }
@@ -508,7 +483,6 @@ img {
 .cart-summary {
     padding: 1.5rem;
     margin-top: 2rem;
-    border-radius: 10px;
 }
 .cart-summary p {
     margin: 0;
@@ -523,11 +497,6 @@ img {
     font-weight: 700;
     text-decoration: none;
 }
-.checkout-link:hover {
-    background-color: #0f5252;
-    color: #ffffff;
-}
-
 .checkout-form-container, .checkout-order-summary {
     padding: 2rem;
 }
