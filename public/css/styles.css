@@ -135,6 +135,12 @@ img {
     border: 1px solid #d5dce3;
     border-radius: 12px;
 }
+.membership-section p, .about-introduction p, .offers-section,
+.category-card p, .mission-section p, .contact-form-container > p,
+.checkout-form-container > p, .contact-info p, .account-heading p:last-child,
+.account-switch, .product-category, .cart-item-details p {
+    color: #555555;
+}
 /* Membership */
 .membership-section {
     margin-top: 2.5rem;
@@ -151,7 +157,6 @@ img {
     margin-bottom: 1rem;
 }
 .membership-section p {
-    color: #555555;
     margin-bottom: 1.5rem;
 }
 .login-button, .register-button {
@@ -203,7 +208,6 @@ img {
 }
 
 .about-introduction p {
-    color: #555555;
     font-size: 1.05rem;
 }
 
@@ -234,7 +238,6 @@ img {
 }
 
 .category-card p {
-    color: #555555;
     margin-bottom: 0;
 }
 
@@ -248,9 +251,7 @@ img {
 .mission-section p {
     max-width: 650px;
     margin: 0 auto 1rem;
-    color : #555555;
 }
-
 .mission-signature {
     color: #198787 !important;
     font-weight: 700;
@@ -260,23 +261,19 @@ img {
 .contact-form-container {
     padding: 2rem;
 }
-
 .contact-form-container h2, .contact-details h2, .checkout-form-container h2, .checkout-order-summary h2 {
     font-size: 1.4rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
 }
 .contact-form-container > p, .checkout-form-container > p {
-    color: #555555;
     margin-bottom: 1.5rem;
 }
-.form-group input:focus, .form-group textarea:focus,
- #checkout-form input:focus, #checkout-form select:focus {
+.form-control:focus, .form-select:focus {
     border-color: #198787;
     outline: 3px solid rgba(25, 135, 135, 0.15);
     box-shadow: none;
 }
-
 .contact-submit, .account-submit, .checkout-submit {
     width: 100%;
     padding: 0.85rem;
@@ -287,11 +284,9 @@ img {
     font-weight: 700;
     cursor: pointer;
 }
-
 .contact-submit:hover,  .account-submit:hover, .checkout-submit:hover {
     background-color: #0f5252;
 }
-
 /* contact cards */
 .contact-details h2 {
     margin-bottom: 0.25rem;
@@ -299,20 +294,16 @@ img {
 .contact-info {
     padding: 1.25rem;
 }
-
 .contact-info h3 {
     color: #198787;
     font-size: 1.1rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
-
 .contact-info p {
-    color: #555555;
     margin-bottom: 0;
     overflow-wrap: anywhere;
 }
-
 /* submission confirmation */
 .contact-success, .account-message, .checkout-success {
     padding: 1rem;
@@ -321,7 +312,6 @@ img {
     color: #0f5132;
     border-radius: 6px;
 }
-
 /* login and register pages */
 .account-page {
     max-width:650px;
@@ -329,35 +319,24 @@ img {
     padding-top: 3rem;
     padding-bottom: 3rem;
 }
-
 .account-card {
     padding: 2.5rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
-
 .account-eyebrow {
     color: #198787;
     font-weight: 700;
     letter-spacing : 2px;
     margin-bottom: 0.5rem;
 }
-
 .account-heading h1 {
     font-size: 2rem;
     font-weight: 800;
     margin-bottom: 0.75rem;
 }
-
-.account-heading p:last-child {
-    color: #555555;
-}
-
-
-
 .account-switch {
     margin: 1.5rem 0 0;
     text-align: center;
-    color: #555555;
 }
 .account-switch a {
     color: #198787;
@@ -411,7 +390,6 @@ img {
     margin-bottom: 1rem;
 }
 .product-detail-description {
-    color: #555555;
      font-size: 1.05rem;
      margin-bottom:  1.5rem;
 }
@@ -471,8 +449,6 @@ img {
     margin-top: auto;
     margin-bottom: 1rem;
 }
-
-
 .cart-content {
     margin-top: 2rem;
 }
@@ -506,7 +482,6 @@ img {
     text-decoration: underline;
 }
 .cart-item-details p {
-    color:#555555;
     margin-bottom: 0;
 }
 .cart-item input {
