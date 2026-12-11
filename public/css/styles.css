@@ -657,7 +657,7 @@ img {
         width: 80px;
         height: 80px;
     }
-    .cart-item label, .cart-itembutton, .cart-item input, .cart-item .line-total {
+    .cart-item label, .cart-item button, .cart-item input, .cart-item .line-total {
         grid-column: 2;
     }
     /* Checkout pae */
