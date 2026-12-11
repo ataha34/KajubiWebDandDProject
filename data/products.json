@@ -5,7 +5,7 @@
     "category": "Consoles",
     "description": "Flagship console from Japanese tech giant Sony.",
     "price": 649.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/ps5.svg",
     "alt": "Placeholder image for Playstation 5"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Consoles",
     "description": "Flagship console from American powerhouse Microsoft.",
     "price": 599.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/xbox.svg",
     "alt": "Placeholder image for Xbox Series X"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Handhelds",
     "description": "The revolutionary handheld pc from valve that begun the brand new wave.",
     "price": 749.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/steam.svg",
     "alt": "Placeholder image for Steam Deck"
   },
   {
@@ -41,7 +41,7 @@
     "category": "Accessories",
     "description": "Recommended controller for Playstation 5.",
     "price": 79.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/ps5.svg",
     "alt": "Placeholder image for Playstation Dual Sense"
   },
   {
@@ -50,7 +50,7 @@
     "category": "Accessories",
     "description": "Brand new steam controller to go with all your gaming devices.",
     "price": 99.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/steam.svg",
     "alt": "Placeholder image for Steam Controller"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Consoles",
     "description": "All new Nintendo Switch 2 with 60fps in handheld mode.",
     "price": 499.99,
-    "image": "/images/Placeholder.svg",
+    "image": "/images/nintendo.svg",
     "alt": "Placeholder image for Nintendo Switch 2"
   }
 ]
