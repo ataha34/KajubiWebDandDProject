@@ -35,7 +35,8 @@ function cartItemHTML(product, qty) {
 // HTML for the total at the bottom of the cart
 function cartSummaryHTML(total) {
   return `
-    <div class="cart-summary">
+    <div class="cart-summary d-flex flex-column flex-md0row justify-content-between
+     align-items-stretch align-items-md-center gap-3 text-center text-md-start">
       <p>Total: <strong>${euro(total)}</strong></p>
       <a href="/checkout" class="checkout-link">Go to checkout</a>
     </div>`;
