@@ -451,12 +451,7 @@ img {
     color: #198787;
     font-weight: 600;
 }
-
 /* Shop Page */
-.shop-page {
-    max-width: 1200px;
-    margin: 0 auto;
-}
 .shop-products { 
     margin-top: 2rem;
  }
@@ -679,7 +674,7 @@ img {
         width: 80px;
         height: 80px;
     }
-    .cart-item label, button, input, .cart-item .line-total {
+    .cart-item label,.cart-item label button,.cart-item label input, .cart-item .line-total {
         grid-column: 2;
     }
     /* Checkout pae */
