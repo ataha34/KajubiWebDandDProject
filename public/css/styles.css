@@ -65,7 +65,7 @@ main {
 }
 /* Skip link accessibility */
 .skip-link {
-    position: asbsolute;
+    position: absolute;
     top: -50px;
     left: 10px;
     background: #ffffff;
@@ -75,7 +75,7 @@ main {
 }
 
 .skip-link:focus {
-    top: 10x;
+    top: 10px;
 }
 
 /* Footer */
@@ -479,14 +479,9 @@ img {
     max-width: 1200px;
     margin: 0 auto;
 }
-
 .shop-products { 
     margin-top: 2rem;
  }
-.shop-hero .page-title {
-    font-weight: 700;
-    margin-bottom: 1rem;
-}
 .product-card {
     height: 100%;
     overflow: hidden;
@@ -548,22 +543,22 @@ img {
     padding: 1.5rem;
     margin-bottom: 1rem;
 }
-.card-item img {
+.cart-item img {
     width: 100px;
     height: 100px;
     object-fit: contain;
     background-color: #f8f9fa;
     border-radius: 6px;
 }
-.card-item-details a {
+.cart-item-details a {
     color: #198787;
     font-weight: 700;
     text-decoration: none;
 }
-.card-item-details a:hover {
+.cart-item-details a:hover {
     text-decoration: underline;
 }
-.card-item-details p {
+.cart-item-details p {
     color:#555555;
     margin-bottom: 0;
 }
@@ -637,8 +632,8 @@ img {
     width: 70px;
     height: 70px;
 }
-.checkout-order-summary .cart-item label, input, button,
-.checkout-order-summary .cart-item .line-total {
+.checkout-order-summary .cart-item label,.checkout-order-summary .cart-item input,
+.checkout-order-summary .cart-item button, .checkout-order-summary .cart-item .line-total {
     grid-column: 2;
 }
 .checkout-order-summary .checkout-link {
@@ -657,19 +652,10 @@ img {
 
 /* Mobile */
 @media (max-width: 600px) {
-
-
     .page-title {
         font-size: 1.7rem;
     }
-    .product-image {
-        height: 180px;
-    }
     /* home page */
-    .home-hero {
-        min-height: 350px;
-        padding: 3rem 1rem;
-    }
     .home-intro {
         font-size: 1rem;
     }
@@ -677,10 +663,6 @@ img {
         padding: 2rem 1rem;
     }
     /* about Us */
-    .about-hero {
-        min-height: 300px;
-        padding: 2.5rem 1rem;
-    }
     .about-introduction {
         margin: 2rem auto;
     }
@@ -712,9 +694,6 @@ img {
     }
     .product-detail-content .add-to-cart {
         max-width: none;
-    }
-    .shop-hero {
-        margin-bottom: 1.5rem;
     }
     .product-image {
         height: 190px;
