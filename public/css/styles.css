@@ -133,13 +133,16 @@ img {
     color: #ffffff;
 }
 
+.membership-section, .contact-form-container, .account-card,
+.product-detail-card, .checkout-form-container, .checkout-order-summary {
+    background-color: #ffffff;
+    border: 1px solid #d5dce3;
+    border-radius: 12px;
+}
 /* Membership */
 .membership-section {
     margin-top: 2.5rem;
     padding: 2.5rem 1.5rem;
-    background-color: #ffffff;
-    border: 1px solid #d5dce3;
-    border-radius: 12px;
     text-align: center;
 }
 
@@ -294,9 +297,6 @@ img {
 
 /* contact form */
 .contact-form-container {
-    background-color: #ffffff;
-    border: 1px solid #d5dce3;
-    border-radius: 12px;
     padding: 2rem;
 }
 
@@ -401,9 +401,6 @@ img {
 }
 
 .account-card {
-    background-color: #ffffff;
-    border: 1px solid #d5dce3;
-    border-radius: 12px;
     padding: 2.5rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
@@ -471,9 +468,6 @@ img {
     gap: 2.5rem;
     align-items: center;
     padding: 2.5rem;
-    background-color: #ffffff;
-    border: 1px solid #d5dce3;
-    border-radius: 12px;
 }
 .product-detail-image {
     display: flex;
@@ -682,9 +676,6 @@ img {
     align-items: start;
 }
 .checkout-form-container, .checkout-order-summary {
-    background-color: #ffffff;
-    border: 1px solid #d5dce3;
-    border-radius: 12px;
     padding: 2rem;
 }
 .checkout-form-container h2, .checkout-order-summary h2 {
